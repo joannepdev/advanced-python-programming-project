@@ -500,7 +500,7 @@ and a burst could not be established.
 
 Retweet activity during bursts was also considered as an additional indicator of information propagation.
 
-The resulting ranked DataFrame highlights authors with the largest contributions to burst activity. 
+The resulting ranked dataframe highlights authors with the largest contributions to burst activity. 
 These results indicate which authors participated in periods of increased activity, but they do not demonstrate by themselves 
 that an author was influential, coordinated, or manipulative.
 
