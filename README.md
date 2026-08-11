@@ -494,7 +494,7 @@ during a burst divided by the total number of tweets in that burst.
 
 The analysis also considered whether authors contributed to multiple bursts as well as their activity occurring shortly
 before the beginning of a burst.
-However, the dataset contains 2891173 tweets from 289173 unique authors. This means that each author appears only once. 
+However, the dataset contains 289173 tweets from 289173 unique authors. This means that each author appears only once. 
 Therefore, repeated contributions across multiple bursts and lag-time patterns between an author's preceding activity 
 and a burst could not be established.
 
