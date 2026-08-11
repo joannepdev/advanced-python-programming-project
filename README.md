@@ -45,7 +45,7 @@ Additionally, a list of related keywords was created to distinguish between rela
 
 A pattern on regular expression search was also created, so that each keyword is escaped to check tweet relevance.
 
-In the current dataset, after performing regular expression patterns, the number of total relevant tweets is 98269, 
+Αfter performing regular expression patterns, the number of total relevant tweets is 98269, 
 while the number of total irrelevant tweets is 190904.
 
 A sample of 20 tweets was analyzed to inspect tweet relevance,
