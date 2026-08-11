@@ -32,8 +32,7 @@ and more detailed feature count.
 - re (Regular Expression)
 - scikit-learn
     - metrics, such as accuracy, precision, recall and F1-score 
-    (precision, recall and F1-score are not used in the current example, but kept in mind for possible future analysis)
-    - confusion matrix and classification report
+    (precision, recall and F1-score are not used in the current example, but kept in mind for possible future analysis - same with confusion matrix and classification report)
 - matplotlib
 
 ## Filtering Irrelevant Tweets
