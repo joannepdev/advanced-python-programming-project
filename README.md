@@ -425,7 +425,7 @@ Authors were then ranked according to their retweet dependency, with higher perc
 
 ## Burst-Origin Analysis
 
-Burst periods identified in Question 2 were used to further investigate which authors contributed to increased activity 
+Burst periods were used to further investigate which authors contributed to increased activity 
 during these periods.
 
 In a total of 289173 tweets, retweets were 240755, while original tweets were 48418.
